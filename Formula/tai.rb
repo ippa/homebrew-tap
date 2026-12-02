@@ -1,27 +1,27 @@
 class Tai < Formula
   desc "Cross-platform terminal AI assistant with guarded command execution"
   homepage "https://tai.ippa.se"
-  version "3.1.0"
+  version "3.2.0"
 
   on_macos do
     on_arm do
-      url "https://github.com/ippa/homebrew-tap/releases/download/tai-v3.1.0/tai_3.1.0_darwin_arm64.tar.gz"
-      sha256 "4f5ad26569a884e7f2e295fa62e71fc1cf9d077f45d117a73450d212fd6cb229"
+      url "https://github.com/ippa/homebrew-tap/releases/download/tai-v3.2.0/tai_3.2.0_darwin_arm64.tar.gz"
+      sha256 "830fe750631513ecc99b3f8c7d1e8cbe0e951da51b805793dd28f66967a40941"
     end
     on_intel do
-      url "https://github.com/ippa/homebrew-tap/releases/download/tai-v3.1.0/tai_3.1.0_darwin_x64.tar.gz"
-      sha256 "949d5c12d7de95879c4dd197a66b5ff70a6a6dc3f0d6cdef7341f0f6aec86b1d"
+      url "https://github.com/ippa/homebrew-tap/releases/download/tai-v3.2.0/tai_3.2.0_darwin_x64.tar.gz"
+      sha256 "fcac7f449636258e82bbae27bc34e86f0e6ca62c6cbd3fe7f23905f84d983e90"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/ippa/homebrew-tap/releases/download/tai-v3.1.0/tai_3.1.0_linux_arm64.tar.gz"
-      sha256 "1d4eb8ef4bbf0aef7c548ddda2fc572aac4eecb700c141464e8d959c71065715"
+      url "https://github.com/ippa/homebrew-tap/releases/download/tai-v3.2.0/tai_3.2.0_linux_arm64.tar.gz"
+      sha256 "a8a7e30b60fabb183462eba810801b197d33cdecef1c02210efef69a295395e8"
     end
     on_intel do
-      url "https://github.com/ippa/homebrew-tap/releases/download/tai-v3.1.0/tai_3.1.0_linux_x64.tar.gz"
-      sha256 "82300b24e765778a880b555c93f8a77d1c92ba0da305d0625da3bd088a4d0e4b"
+      url "https://github.com/ippa/homebrew-tap/releases/download/tai-v3.2.0/tai_3.2.0_linux_x64.tar.gz"
+      sha256 "5e5800b8c5a8745f40cc2c1b19b764fd073f25e499337fbb053a8c9f87f4d7cb"
     end
   end
 
