@@ -1,16 +1,16 @@
 class Clientarmy < Formula
   desc "Manage Android emulators, iOS simulators, and browser windows"
   homepage "https://github.com/ippa/homebrew-tap"
-  version "0.7.1"
+  version "0.7.2"
 
   on_arm do
-    url "https://github.com/ippa/homebrew-tap/releases/download/clientarmy-v0.7.1/clientarmy_0.7.1_darwin_arm64.tar.gz"
-    sha256 "f07358eb7b41e2ad0526e4c184e0d350ffc5bca50988ff53669c049da92633d3"
+    url "https://github.com/ippa/homebrew-tap/releases/download/clientarmy-v0.7.2/clientarmy_0.7.2_darwin_arm64.tar.gz"
+    sha256 "ea6775e144443d45817187a9ab0f26c296d5ea7fadec99779ae1d8198eb78de2"
   end
 
   on_intel do
-    url "https://github.com/ippa/homebrew-tap/releases/download/clientarmy-v0.7.1/clientarmy_0.7.1_darwin_amd64.tar.gz"
-    sha256 "b70500d9ef4ccbae8adab6ea1dfb6f61c61df409b549905d71e2025b5b8f03cd"
+    url "https://github.com/ippa/homebrew-tap/releases/download/clientarmy-v0.7.2/clientarmy_0.7.2_darwin_amd64.tar.gz"
+    sha256 "d343dee3b4e3ef6f2837eafee081bd92aa2bdc21dae10801c5ae9385798226be"
   end
 
   depends_on macos: :ventura
